@@ -1,0 +1,30 @@
+# Unprofiled fixed-set NVFP4 follow-up
+
+Historical Q1 is the incumbent. This is a separate evaluation authorized after the recovered N1 development gate failed. Under profiling, quotation marks on page 63202 and a trailing period on page 54624 lowered N1 to 0.987326 ANLS and 18/20 exact matches against Q1 at 1.000000 and 20/20. Both unprofiled development arms scored 1.000000 on both metrics. Retain those observations as secondary stability evidence, outside the primary estimates.
+
+## Acquisition
+
+Use the recovered deployment and package lock for both arms. The original manifests contain three seeded orders for the same 200 previously evaluated pages from 171 documents. Each fresh process receives the same four-page C=1, 2, 4 warmup as in recovery, then five continuous passes of its pair’s order through four closed-loop client slots. Keep the slots active across pass boundaries. Pairs run Q1 then N1, N1 then Q1, and Q1 then N1. This yields six unprofiled processes, 1,000 requests per process, and 15 observations per page per arm. Retain the original instance IDs, canonical bodies, images, references and preprocessing.
+
+Launch each job in a separate foreground WSL invocation on the shared desktop. Allow the preceding job to release its Ubuntu instance normally. Use the original native worker, packed-weight validation, memory and graph observers, raw SSE client, GPU query cadence and monotonic clock. Preserve all attempts. If startup is interrupted before a measured request, retain its directory and diagnose before resuming the same job. If a measured stream is interrupted, retain all available evidence and identify missing outcomes and clock boundaries. Keep every timed pause and every started measurement. Selection and replacement based on speed, quality or unusual timing are excluded. Complete the prespecified sequence without examining scores to retune either arm.
+
+The existing native-execution trace and the profiled stability evidence remain in the recovery campaign. Each new worker verifies its deployed modules, package lock and effective controls. Reuse those traces unless an observed execution discrepancy warrants a distinct diagnostic.
+
+## Primary analysis
+
+- Use the existing streaming client, DocVQA scorer and original reference aliases. Score the retained answer as emitted by the client, including punctuation, with only the existing scorer’s handling of case and whitespace. Retain both raw text metrics and failure-inclusive project metrics. Empty, failed, missing and capped predictions score zero in the primary quality estimates.
+- Within each equal-weight page, average all 15 outcomes per arm before aggregation. Preserve the 200-page denominator. Apply the original point rule to the pooled N1-minus-Q1 results. ANLS and exact-match losses must each be at most 0.01 absolute with the existing 1e-12 numerical tolerance. Sum failures and truncations over all attempts and allow no increase in either.
+- Report raw ANLS and EM for each run and each arm, with paired changes. Report percentile 95% intervals using 2,000 seeded resamples of the 171 source documents with replacement. Each selected document contributes all its pages. Use seed 20261123 and the original paired bootstrap implementation for differences. Apply the same draws to estimate arm intervals. Interpret the point rule and interval relative to the margin separately.
+- Compute completed answers per second from first monotonic submission through last terminal, including failures, startup-excluded pauses and the final drain. Report completed-request p50 and p95 answer-ready, first-content and HTTP-completion latency with denominators. Show absolute run values and N1-minus-Q1 latency differences in each pair, each rate ratio, and the geometric mean across the three fresh-process pairs. Use the number of pairs with a gain, the range of pair ratios and the order pattern to assess repeatability. Page-level bootstrap intervals describe quality uncertainty. The experimental units for performance are the three pairs.
+- Separate model-load allocation, unique parameter/buffer storage, worker allocated/reserved and peak memory, sampled whole-device use, and fixed KV capacity. Report startup, compilation, capture and warmup separately. For each measured run, record the longest interval with all four requests outstanding and no terminal, plus every such interval of at least 2.5 s. Check request IDs, last/first content events, refill timing, server logs and bracketed telemetry around flags. Attribute a cause only when the records identify it. Include end-to-end gaps and the largest refill delay as additional timeline observations. Disclose desktop sharing and cache warming.
+
+## Secondary review of changed answers
+
+Compare verbatim raw response text and terminal status at the matched page, pair and pass. Review every distinct changed Q1/N1 text combination against the question and reference aliases, including differences with equal scores. Record its frequency, instance IDs, both original texts, numerical scores and rationale. Report variation within each arm across repeats. Use the following categories only for describing the observations.
+
+- Formatting only covers the same answer with superficial casing, spacing, quoting, punctuation or an unambiguous equivalent numeric display. Decimal points, signs, units and punctuation within identifiers can change the value and require review in context.
+- Equivalent wording covers a paraphrase or alternate name with the same answer beyond typography.
+- Changed content covers changes to a name, number, identifier, unit, polarity, constituent item or factual statement. Mixed substantive and formatting changes count here.
+- Uncertain covers a difference whose meaning cannot be determined from the question and references. Different terminal outcomes are labeled separately.
+
+Keep every category in the original metrics. The review does not change reference aliases, rescore answers, adjust the guardrail or trigger reruns.

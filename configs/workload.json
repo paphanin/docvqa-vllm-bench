@@ -1,0 +1,27 @@
+{
+  "manifest_sha256": "71a10bc911eae53e8497aacdb8ea973e44f4b1443e9ef87c07611e48fda9dbb8",
+  "inputs_sha256": "2fb7774ff975b1923bcf1384308f0a88b799024d05043e6f92ded5b58a498b6f",
+  "contract_sha256": "1c5155a0a77014c1c8766df792440540c77f6492f226b1f0bc549bcb33b89e97",
+  "max_prompt_tokens": 1074,
+  "max_model_len": 1152,
+  "output_cap": 64,
+  "block_size": 64,
+  "max_num_seqs": 4,
+  "kv_bytes_per_token": 147456,
+  "kv_cache_memory_bytes": 805306368,
+  "kv_derivation": "Four maximum-length requests plus one spare block per slot, round up to 256 MiB",
+  "warmup": [
+    "dv-val-63827",
+    "dv-val-788",
+    "dv-val-59926",
+    "dv-val-50838"
+  ],
+  "profile": [
+    "dv-val-63827",
+    "dv-val-57276",
+    "dv-val-56077",
+    "dv-val-63202",
+    "dv-val-50838"
+  ],
+  "q1_inputs_equal": true
+}

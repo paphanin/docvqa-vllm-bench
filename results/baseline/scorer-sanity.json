@@ -1,0 +1,232 @@
+{
+  "cases": [
+    {
+      "sample_id": "exact",
+      "source_group": null,
+      "status": "completed",
+      "answer": "AC-140",
+      "references": [
+        "AC-140"
+      ],
+      "distances": [
+        0.0
+      ],
+      "text_anls": 1.0,
+      "text_em": 1.0,
+      "outcome_anls": 1.0,
+      "outcome_em": 1.0
+    },
+    {
+      "sample_id": "alternate",
+      "source_group": null,
+      "status": "completed",
+      "answer": "San Francisco",
+      "references": [
+        "UCSF",
+        "San Francisco"
+      ],
+      "distances": [
+        0.8461538461538461,
+        0.0
+      ],
+      "text_anls": 1.0,
+      "text_em": 1.0,
+      "outcome_anls": 1.0,
+      "outcome_em": 1.0
+    },
+    {
+      "sample_id": "case",
+      "source_group": null,
+      "status": "completed",
+      "answer": "BLUE",
+      "references": [
+        "Blue"
+      ],
+      "distances": [
+        0.0
+      ],
+      "text_anls": 1.0,
+      "text_em": 1.0,
+      "outcome_anls": 1.0,
+      "outcome_em": 1.0
+    },
+    {
+      "sample_id": "outer whitespace",
+      "source_group": null,
+      "status": "completed",
+      "answer": "New York",
+      "references": [
+        "  New York"
+      ],
+      "distances": [
+        0.0
+      ],
+      "text_anls": 1.0,
+      "text_em": 1.0,
+      "outcome_anls": 1.0,
+      "outcome_em": 1.0
+    },
+    {
+      "sample_id": "internal whitespace",
+      "source_group": null,
+      "status": "completed",
+      "answer": "new  YORK",
+      "references": [
+        "New York"
+      ],
+      "distances": [
+        0.0
+      ],
+      "text_anls": 1.0,
+      "text_em": 0.0,
+      "outcome_anls": 1.0,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "digit",
+      "source_group": null,
+      "status": "completed",
+      "answer": "1235",
+      "references": [
+        "1234"
+      ],
+      "distances": [
+        0.25
+      ],
+      "text_anls": 0.75,
+      "text_em": 0.0,
+      "outcome_anls": 0.75,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "unrelated",
+      "source_group": null,
+      "status": "completed",
+      "answer": "abcd",
+      "references": [
+        "9999"
+      ],
+      "distances": [
+        1.0
+      ],
+      "text_anls": 0.0,
+      "text_em": 0.0,
+      "outcome_anls": 0.0,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "inclusive cutoff",
+      "source_group": null,
+      "status": "completed",
+      "answer": "abXY",
+      "references": [
+        "abcd"
+      ],
+      "distances": [
+        0.5
+      ],
+      "text_anls": 0.5,
+      "text_em": 0.0,
+      "outcome_anls": 0.5,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "below cutoff",
+      "source_group": null,
+      "status": "completed",
+      "answer": "abXYZ",
+      "references": [
+        "abcde"
+      ],
+      "distances": [
+        0.6
+      ],
+      "text_anls": 0.0,
+      "text_em": 0.0,
+      "outcome_anls": 0.0,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "empty",
+      "source_group": null,
+      "status": "empty",
+      "answer": "",
+      "references": [
+        "real"
+      ],
+      "distances": [
+        1.0
+      ],
+      "text_anls": 0.0,
+      "text_em": 0.0,
+      "outcome_anls": 0.0,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "missing",
+      "source_group": null,
+      "status": "missing",
+      "answer": "",
+      "references": [
+        "nan"
+      ],
+      "distances": [
+        1.0
+      ],
+      "text_anls": 0.0,
+      "text_em": 0.0,
+      "outcome_anls": 0.0,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "truncated",
+      "source_group": null,
+      "status": "truncated",
+      "answer": "ABC",
+      "references": [
+        "ABC"
+      ],
+      "distances": [
+        0.0
+      ],
+      "text_anls": 1.0,
+      "text_em": 1.0,
+      "outcome_anls": 0.0,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "partial error",
+      "source_group": null,
+      "status": "failed",
+      "answer": "ABC",
+      "references": [
+        "ABC"
+      ],
+      "distances": [
+        0.0
+      ],
+      "text_anls": 1.0,
+      "text_em": 1.0,
+      "outcome_anls": 0.0,
+      "outcome_em": 0.0
+    },
+    {
+      "sample_id": "raw length denominator",
+      "source_group": null,
+      "status": "completed",
+      "answer": "A C",
+      "references": [
+        "A   B"
+      ],
+      "distances": [
+        0.2
+      ],
+      "text_anls": 0.8,
+      "text_em": 0.0,
+      "outcome_anls": 0.8,
+      "outcome_em": 0.0
+    }
+  ],
+  "duplicate_rejected": true,
+  "unexpected_rejected": true
+}

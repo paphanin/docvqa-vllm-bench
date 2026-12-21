@@ -1,0 +1,47 @@
+{
+  "Q1": {
+    "outcome_anls": 0.9652418834927542,
+    "outcome_em": 0.8933333333333333,
+    "failures": 0,
+    "truncations": 0
+  },
+  "P1": {
+    "outcome_anls": 0.957588196323442,
+    "outcome_em": 0.8833333333333333,
+    "failures": 0,
+    "truncations": 0
+  },
+  "policy": {
+    "max_anls_loss": 0.01,
+    "max_em_loss": 0.01,
+    "additional_failures": 0,
+    "additional_truncations": 0
+  },
+  "passed": true,
+  "per_pair_pass": [
+    true,
+    true,
+    true
+  ],
+  "paired": {
+    "groups": 171,
+    "unique_pages": 200,
+    "bootstrap_draws": 2000,
+    "mean_delta_anls": -0.00765368716931217,
+    "mean_delta_em": -0.01,
+    "anls_ci95": [
+      -0.02003831467736645,
+      0.0009252760380547829
+    ],
+    "em_ci95": [
+      -0.026357740425205313,
+      0.0034364261168384883
+    ]
+  },
+  "checks": {
+    "ANLS": true,
+    "EM": true,
+    "failures": true,
+    "truncations": true
+  }
+}

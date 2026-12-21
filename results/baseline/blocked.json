@@ -1,0 +1,6 @@
+[
+  {
+    "run": "artifacts/runs/20261123T125413Z-smoke-B0-051a9b88",
+    "reason": "resolved mm kwargs: {'size': {'longest_edge': 1048576, 'shortest_edge': 65536}, 'device': 'cpu'}, required {'size': {'shortest_edge': 65536, 'longest_edge': 1048576}}"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "dev": 20,
+  "eval": 200,
+  "evaluation_documents": 171,
+  "manifest_sha256": "71a10bc911eae53e8497aacdb8ea973e44f4b1443e9ef87c07611e48fda9dbb8",
+  "verified_unique_bodies": 220,
+  "verified_measured_submissions": {
+    "smoke": 31,
+    "load": 60,
+    "profile": 9,
+    "scheduler": 40,
+    "variant": 20,
+    "confirm": 1800
+  },
+  "observed_grids_matching_offline": 40
+}

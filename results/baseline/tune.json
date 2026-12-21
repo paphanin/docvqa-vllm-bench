@@ -1,0 +1,39 @@
+{
+  "selected": {
+    "budget": 8192,
+    "run": "artifacts/runs/20261123T130832Z-scheduler-S1-b872a106",
+    "summary": {
+      "expected": 20,
+      "attempted": 20,
+      "completed": 20,
+      "failed_requests": 0,
+      "empty": 0,
+      "missing": 0,
+      "truncations": 0,
+      "makespan_s": 2.683327699,
+      "failures": 0,
+      "text_anls": 0.9988888888888889,
+      "text_em": 0.95,
+      "outcome_anls": 0.9988888888888889,
+      "outcome_em": 0.95,
+      "completed_per_s": 7.453431799423318,
+      "completed_exact_per_s": 7.080760209452152,
+      "p50_ready_s": 0.462232181,
+      "p95_ready_s": 0.9129580155500001,
+      "p50_http_s": 0.4622226255,
+      "p95_http_s": 0.9129447297500001,
+      "p50_first_s": 0.2766515165,
+      "p95_first_s": 0.45156417555000006,
+      "failure_durations_s": [],
+      "prompt_tokens": 20168,
+      "output_tokens": 115
+    },
+    "passes": true
+  },
+  "second": {
+    "condition": "Q1",
+    "run": "artifacts/runs/20261123T130941Z-variant-Q1-f9ea8410",
+    "passes": true
+  },
+  "blockers": []
+}

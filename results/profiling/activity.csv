@@ -1,0 +1,171 @@
+run,condition,profiler,time_class,metric,value,unit,count,scope_and_coverage
+01-B0-on-a4997cb8e6,B0,True,client elapsed,makespan,2.728011095,s,20,"First submit to last terminal, four concurrent slots"
+01-B0-on-a4997cb8e6,B0,True,client elapsed,p50 first,260.20434449999993,ms,20,Percentile of completed request lifetimes
+01-B0-on-a4997cb8e6,B0,True,client elapsed,p95 first,439.60531325,ms,20,Percentile of completed request lifetimes
+01-B0-on-a4997cb8e6,B0,True,client elapsed,p50 http,486.79640800000004,ms,20,Percentile of completed request lifetimes
+01-B0-on-a4997cb8e6,B0,True,client elapsed,p95 http,852.9485748000001,ms,20,Percentile of completed request lifetimes
+01-B0-on-a4997cb8e6,B0,True,client elapsed,p50 ready,486.809653,ms,20,Percentile of completed request lifetimes
+01-B0-on-a4997cb8e6,B0,True,client elapsed,p95 ready,852.9624869,ms,20,Percentile of completed request lifetimes
+01-B0-on-a4997cb8e6,B0,True,workload outcome,completed_per_s,7.331348481923971,requests/s,20,Complete fixed manifest
+01-B0-on-a4997cb8e6,B0,True,workload outcome,prompt_tokens,20168,tokens,20,Complete fixed manifest
+01-B0-on-a4997cb8e6,B0,True,workload outcome,output_tokens,115,tokens,20,Complete fixed manifest
+01-B0-on-a4997cb8e6,B0,True,workload outcome,outcome_anls,0.9988888888888889,score,20,Complete fixed manifest
+01-B0-on-a4997cb8e6,B0,True,workload outcome,outcome_em,0.95,fraction,20,Complete fixed manifest
+01-B0-on-a4997cb8e6,B0,True,workload outcome,failures,0,requests,20,Complete fixed manifest
+01-B0-on-a4997cb8e6,B0,True,workload outcome,truncations,0,requests,20,Complete fixed manifest
+01-B0-on-a4997cb8e6,B0,True,server elapsed,request_queue_time,0.01221135025843978,ms,20,Mean over server histogram delta; request intervals can overlap
+01-B0-on-a4997cb8e6,B0,True,server elapsed,request_render_duration,28.561165849896497,ms,20,Mean over server histogram delta; request intervals can overlap
+01-B0-on-a4997cb8e6,B0,True,server elapsed,request_prefill_time,201.25613894997514,ms,20,Mean over server histogram delta; request intervals can overlap
+01-B0-on-a4997cb8e6,B0,True,server elapsed,request_decode_time,253.2956392991764,ms,20,Mean over server histogram delta; request intervals can overlap
+01-B0-on-a4997cb8e6,B0,True,server elapsed,time_to_first_token,268.75332593917847,ms,20,Mean over server histogram delta; request intervals can overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,Memcpy DtoD,0.44941400000000015,ms,86,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,Memcpy DtoH,0.07873599999999997,ms,92,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,Memcpy HtoD,2.9884890000000013,ms,192,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,all device activities,2639.9754230000053,ms,31979,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,device in decode batches,274.17848099999486,ms,14286,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,device in mixed batches,2294.832016999961,ms,16311,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,device in prefill batches,31.849611999999993,ms,876,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,device in unattributed batches,39.11531299999996,ms,506,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,encoder / BF16 GEMM/GEMV,390.5387910000029,ms,2340,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,encoder / FlashAttention,319.0516170000001,ms,540,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,encoder / other kernels,41.258881999999836,ms,4060,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,encoder kernels,750.8492900000001,ms,6940,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,gpu_memcpy,3.5166390000000005,ms,370,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,gpu_memset,0.9922450000000025,ms,1579,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,graph-node activities,273.6999109999952,ms,13948,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,kernel,2635.4665390000273,ms,30030,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,nonencoder forward / BF16 GEMM/GEMV,1692.997066000008,ms,6624,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,nonencoder forward / FlashAttention,88.90274900000018,ms,2592,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,nonencoder forward / other kernels,63.68085699999925,ms,13460,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,nonencoder forward kernels,1845.5806720000378,ms,22676,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,unattributed / BF16 GEMM/GEMV,37.85185499999999,ms,46,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,unattributed / other kernels,1.1847220000000007,ms,368,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,unattributed kernels,39.03657699999992,ms,414,Rank-0 GPU device 0; categories and streams may overlap
+01-B0-on-a4997cb8e6,B0,True,device activity sum,nonencoder forward / DeepGEMM FP8 GEMM,0,ms,0,No matching device event in this launch scope
+01-B0-on-a4997cb8e6,B0,True,device activity sum,nonencoder forward / DeepGEMM split-K reduction,0,ms,0,No matching device event in this launch scope
+01-B0-on-a4997cb8e6,B0,True,device activity sum,nonencoder forward / FP8 quantization/fusions,0,ms,0,No matching device event in this launch scope
+01-B0-on-a4997cb8e6,B0,True,device timeline,first_to_last_device_ms,2718.9603004140627,ms,31979,Union across streams inside first-to-last recorded CUDA activity
+01-B0-on-a4997cb8e6,B0,True,device timeline,device_union_ms,2639.641463562476,ms,31979,Union across streams inside first-to-last recorded CUDA activity
+01-B0-on-a4997cb8e6,B0,True,device timeline,no_recorded_device_activity_ms,79.31883685158658,ms,31979,Union across streams inside first-to-last recorded CUDA activity
+01-B0-on-a4997cb8e6,B0,True,device timeline,largest_observed_gap_ms,1.2167076718750005,ms,31979,Union across streams inside first-to-last recorded CUDA activity
+01-B0-on-a4997cb8e6,B0,True,host timeline,largest worker launch-start gap,124.7826591796875,ms,16108,CUDA runtime/driver launch call starts inside rank-0 trace; replay may launch many kernels
+01-B0-on-a4997cb8e6,B0,True,device traffic,Memcpy HtoD,120181408,bytes,192,CUPTI memcpy activities
+01-B0-on-a4997cb8e6,B0,True,device traffic,Memcpy DtoD,976827392,bytes,86,CUPTI memcpy activities
+01-B0-on-a4997cb8e6,B0,True,device traffic,Memcpy DtoH,1668,bytes,92,CUPTI memcpy activities
+01-B0-on-a4997cb8e6,B0,True,stream elapsed,encoder including transfers,770.6200656890869,ms,20,"Sum of per-call CUDA-event intervals, includes intervening gaps"
+01-B0-on-a4997cb8e6,B0,True,scheduler,prefill batches,1,batches,1,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,prefill context_tokens,304,tokens,1,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,prefill decode_tokens,0,tokens,1,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,mixed batches,19,batches,19,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,mixed context_tokens,19864,tokens,19,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,mixed decode_tokens,42,tokens,19,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,decode batches,26,batches,26,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,decode context_tokens,0,tokens,26,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,decode decode_tokens,73,tokens,26,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,empty batches,1,batches,1,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,empty context_tokens,0,tokens,1,Worker's native execution scopes
+01-B0-on-a4997cb8e6,B0,True,scheduler,empty decode_tokens,0,tokens,1,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,client elapsed,makespan,1.741248525,s,20,"First submit to last terminal, four concurrent slots"
+02-Q1-on-a4997cb8e6,Q1,True,client elapsed,p50 first,175.793947,ms,20,Percentile of completed request lifetimes
+02-Q1-on-a4997cb8e6,Q1,True,client elapsed,p95 first,293.97588690000003,ms,20,Percentile of completed request lifetimes
+02-Q1-on-a4997cb8e6,Q1,True,client elapsed,p50 http,318.84542100000004,ms,20,Percentile of completed request lifetimes
+02-Q1-on-a4997cb8e6,Q1,True,client elapsed,p95 http,493.05517480000003,ms,20,Percentile of completed request lifetimes
+02-Q1-on-a4997cb8e6,Q1,True,client elapsed,p50 ready,318.8582005,ms,20,Percentile of completed request lifetimes
+02-Q1-on-a4997cb8e6,Q1,True,client elapsed,p95 ready,493.06821855000004,ms,20,Percentile of completed request lifetimes
+02-Q1-on-a4997cb8e6,Q1,True,workload outcome,completed_per_s,11.486011165465309,requests/s,20,Complete fixed manifest
+02-Q1-on-a4997cb8e6,Q1,True,workload outcome,prompt_tokens,20168,tokens,20,Complete fixed manifest
+02-Q1-on-a4997cb8e6,Q1,True,workload outcome,output_tokens,114,tokens,20,Complete fixed manifest
+02-Q1-on-a4997cb8e6,Q1,True,workload outcome,outcome_anls,1.0,score,20,Complete fixed manifest
+02-Q1-on-a4997cb8e6,Q1,True,workload outcome,outcome_em,1.0,fraction,20,Complete fixed manifest
+02-Q1-on-a4997cb8e6,Q1,True,workload outcome,failures,0,requests,20,Complete fixed manifest
+02-Q1-on-a4997cb8e6,Q1,True,workload outcome,truncations,0,requests,20,Complete fixed manifest
+02-Q1-on-a4997cb8e6,Q1,True,server elapsed,request_queue_time,0.010873199425986968,ms,20,Mean over server histogram delta; request intervals can overlap
+02-Q1-on-a4997cb8e6,Q1,True,server elapsed,request_render_duration,33.62732169953233,ms,20,Mean over server histogram delta; request intervals can overlap
+02-Q1-on-a4997cb8e6,Q1,True,server elapsed,request_prefill_time,124.95644995033217,ms,20,Mean over server histogram delta; request intervals can overlap
+02-Q1-on-a4997cb8e6,Q1,True,server elapsed,request_decode_time,149.05196285035345,ms,20,Mean over server histogram delta; request intervals can overlap
+02-Q1-on-a4997cb8e6,Q1,True,server elapsed,time_to_first_token,185.78808307647705,ms,20,Mean over server histogram delta; request intervals can overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,Memcpy DtoD,0.4051219999999997,ms,90,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,Memcpy DtoH,0.07992699999999997,ms,108,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,Memcpy HtoD,2.8248259999999967,ms,203,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,all device activities,1676.6303879999998,ms,43531,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,device in decode batches,257.2702840000028,ms,24522,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,device in mixed batches,1284.5637310000036,ms,16498,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,device in prefill batches,90.3093110000001,ms,1917,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,device in unattributed batches,44.487061999999966,ms,594,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,encoder / BF16 GEMM/GEMV,382.2953039999998,ms,2223,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,encoder / FlashAttention,308.0806350000001,ms,513,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,encoder / other kernels,42.09282600000013,ms,3859,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,encoder kernels,732.468764999999,ms,6595,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,gpu_memcpy,3.3098749999999955,ms,401,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,gpu_memset,0.09388099999999991,ms,195,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,graph-node activities,256.6983750000025,ms,24080,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,kernel,1673.2266319999992,ms,42935,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,nonencoder forward / DeepGEMM FP8 GEMM,665.3269799999957,ms,7776,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,nonencoder forward / DeepGEMM split-K reduction,56.51873799999925,ms,2556,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,nonencoder forward / FP8 quantization/fusions,58.46116000000043,ms,13608,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,nonencoder forward / FlashAttention,91.94439300000073,ms,3168,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,nonencoder forward / other kernels,24.099461000000236,ms,8746,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,nonencoder forward kernels,896.3507320000072,ms,35854,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,unattributed / BF16 GEMM/GEMV,42.658027000000004,ms,54,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,unattributed / other kernels,1.7491079999999994,ms,432,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,unattributed kernels,44.40713499999998,ms,486,Rank-0 GPU device 0; categories and streams may overlap
+02-Q1-on-a4997cb8e6,Q1,True,device activity sum,nonencoder forward / BF16 GEMM/GEMV,0,ms,0,No matching device event in this launch scope
+02-Q1-on-a4997cb8e6,Q1,True,device timeline,first_to_last_device_ms,1722.7805417109373,ms,43531,Union across streams inside first-to-last recorded CUDA activity
+02-Q1-on-a4997cb8e6,Q1,True,device timeline,device_union_ms,1620.5231617343882,ms,43531,Union across streams inside first-to-last recorded CUDA activity
+02-Q1-on-a4997cb8e6,Q1,True,device timeline,no_recorded_device_activity_ms,102.25737997654919,ms,43531,Union across streams inside first-to-last recorded CUDA activity
+02-Q1-on-a4997cb8e6,Q1,True,device timeline,largest_observed_gap_ms,4.57187005468749,ms,43531,Union across streams inside first-to-last recorded CUDA activity
+02-Q1-on-a4997cb8e6,Q1,True,host timeline,largest worker launch-start gap,76.7025283203125,ms,18889,CUDA runtime/driver launch call starts inside rank-0 trace; replay may launch many kernels
+02-Q1-on-a4997cb8e6,Q1,True,device traffic,Memcpy HtoD,120181572,bytes,203,CUPTI memcpy activities
+02-Q1-on-a4997cb8e6,Q1,True,device traffic,Memcpy DtoD,893564928,bytes,90,CUPTI memcpy activities
+02-Q1-on-a4997cb8e6,Q1,True,device traffic,Memcpy DtoH,1680,bytes,108,CUPTI memcpy activities
+02-Q1-on-a4997cb8e6,Q1,True,stream elapsed,encoder including transfers,766.1799564361572,ms,19,"Sum of per-call CUDA-event intervals, includes intervening gaps"
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,prefill batches,2,batches,2,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,prefill context_tokens,1345,tokens,2,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,prefill decode_tokens,0,tokens,2,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,mixed batches,18,batches,18,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,mixed context_tokens,18823,tokens,18,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,mixed decode_tokens,41,tokens,18,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,decode batches,34,batches,34,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,decode context_tokens,0,tokens,34,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,decode decode_tokens,73,tokens,34,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,empty batches,1,batches,1,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,empty context_tokens,0,tokens,1,Worker's native execution scopes
+02-Q1-on-a4997cb8e6,Q1,True,scheduler,empty decode_tokens,0,tokens,1,Worker's native execution scopes
+03-Q1-off-a4997cb8e6,Q1,False,client elapsed,makespan,1.705224795,s,20,"First submit to last terminal, four concurrent slots"
+03-Q1-off-a4997cb8e6,Q1,False,client elapsed,p50 first,186.15265250000002,ms,20,Percentile of completed request lifetimes
+03-Q1-off-a4997cb8e6,Q1,False,client elapsed,p95 first,281.02497555,ms,20,Percentile of completed request lifetimes
+03-Q1-off-a4997cb8e6,Q1,False,client elapsed,p50 http,314.19193099999995,ms,20,Percentile of completed request lifetimes
+03-Q1-off-a4997cb8e6,Q1,False,client elapsed,p95 http,467.1809240500001,ms,20,Percentile of completed request lifetimes
+03-Q1-off-a4997cb8e6,Q1,False,client elapsed,p50 ready,314.20226799999995,ms,20,Percentile of completed request lifetimes
+03-Q1-off-a4997cb8e6,Q1,False,client elapsed,p95 ready,467.1941133500001,ms,20,Percentile of completed request lifetimes
+03-Q1-off-a4997cb8e6,Q1,False,workload outcome,completed_per_s,11.72865891854452,requests/s,20,Complete fixed manifest
+03-Q1-off-a4997cb8e6,Q1,False,workload outcome,prompt_tokens,20168,tokens,20,Complete fixed manifest
+03-Q1-off-a4997cb8e6,Q1,False,workload outcome,output_tokens,114,tokens,20,Complete fixed manifest
+03-Q1-off-a4997cb8e6,Q1,False,workload outcome,outcome_anls,1.0,score,20,Complete fixed manifest
+03-Q1-off-a4997cb8e6,Q1,False,workload outcome,outcome_em,1.0,fraction,20,Complete fixed manifest
+03-Q1-off-a4997cb8e6,Q1,False,workload outcome,failures,0,requests,20,Complete fixed manifest
+03-Q1-off-a4997cb8e6,Q1,False,workload outcome,truncations,0,requests,20,Complete fixed manifest
+03-Q1-off-a4997cb8e6,Q1,False,server elapsed,request_queue_time,1.5147288006119197,ms,20,Mean over server histogram delta; request intervals can overlap
+03-Q1-off-a4997cb8e6,Q1,False,server elapsed,request_render_duration,31.72475499959546,ms,20,Mean over server histogram delta; request intervals can overlap
+03-Q1-off-a4997cb8e6,Q1,False,server elapsed,request_prefill_time,125.4118134998862,ms,20,Mean over server histogram delta; request intervals can overlap
+03-Q1-off-a4997cb8e6,Q1,False,server elapsed,request_decode_time,138.3742695004912,ms,20,Mean over server histogram delta; request intervals can overlap
+03-Q1-off-a4997cb8e6,Q1,False,server elapsed,time_to_first_token,185.0459337234497,ms,20,Mean over server histogram delta; request intervals can overlap
+04-B0-off-a4997cb8e6,B0,False,client elapsed,makespan,2.571096306,s,20,"First submit to last terminal, four concurrent slots"
+04-B0-off-a4997cb8e6,B0,False,client elapsed,p50 first,250.393182,ms,20,Percentile of completed request lifetimes
+04-B0-off-a4997cb8e6,B0,False,client elapsed,p95 first,364.32408410000005,ms,20,Percentile of completed request lifetimes
+04-B0-off-a4997cb8e6,B0,False,client elapsed,p50 http,474.04673149999996,ms,20,Percentile of completed request lifetimes
+04-B0-off-a4997cb8e6,B0,False,client elapsed,p95 http,772.3971805000001,ms,20,Percentile of completed request lifetimes
+04-B0-off-a4997cb8e6,B0,False,client elapsed,p50 ready,474.060891,ms,20,Percentile of completed request lifetimes
+04-B0-off-a4997cb8e6,B0,False,client elapsed,p95 ready,772.41762165,ms,20,Percentile of completed request lifetimes
+04-B0-off-a4997cb8e6,B0,False,workload outcome,completed_per_s,7.778782908025383,requests/s,20,Complete fixed manifest
+04-B0-off-a4997cb8e6,B0,False,workload outcome,prompt_tokens,20168,tokens,20,Complete fixed manifest
+04-B0-off-a4997cb8e6,B0,False,workload outcome,output_tokens,115,tokens,20,Complete fixed manifest
+04-B0-off-a4997cb8e6,B0,False,workload outcome,outcome_anls,0.9988888888888889,score,20,Complete fixed manifest
+04-B0-off-a4997cb8e6,B0,False,workload outcome,outcome_em,0.95,fraction,20,Complete fixed manifest
+04-B0-off-a4997cb8e6,B0,False,workload outcome,failures,0,requests,20,Complete fixed manifest
+04-B0-off-a4997cb8e6,B0,False,workload outcome,truncations,0,requests,20,Complete fixed manifest
+04-B0-off-a4997cb8e6,B0,False,server elapsed,request_queue_time,0.01032550098898355,ms,20,Mean over server histogram delta; request intervals can overlap
+04-B0-off-a4997cb8e6,B0,False,server elapsed,request_render_duration,27.88820570021926,ms,20,Mean over server histogram delta; request intervals can overlap
+04-B0-off-a4997cb8e6,B0,False,server elapsed,request_prefill_time,166.29115134855965,ms,20,Mean over server histogram delta; request intervals can overlap
+04-B0-off-a4997cb8e6,B0,False,server elapsed,request_decode_time,223.9490404004755,ms,20,Mean over server histogram delta; request intervals can overlap
+04-B0-off-a4997cb8e6,B0,False,server elapsed,time_to_first_token,266.22334718704224,ms,20,Mean over server histogram delta; request intervals can overlap

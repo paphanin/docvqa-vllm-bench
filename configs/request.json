@@ -1,0 +1,9 @@
+{
+  "alias": "docvqa",
+  "instruction": "Answer the question using a single word or short phrase from the document. Return only the answer, without explanation.",
+  "order": ["image_url", "instruction_newline_question"],
+  "generation": {"temperature": 0, "top_p": 1, "top_k": -1, "min_p": 0, "repetition_penalty": 1, "presence_penalty": 0, "frequency_penalty": 0, "max_tokens": 64, "seed": 20261123, "n": 1, "ignore_eos": false, "stop": [], "skip_special_tokens": true},
+  "mm_processor_kwargs": {"size": {"shortest_edge": 65536, "longest_edge": 1048576}},
+  "normalization": "strip outer whitespace",
+  "timeout_seconds": 120
+}

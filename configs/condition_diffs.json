@@ -1,0 +1,30 @@
+{
+  "B0": {
+    "checkpoint": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "token_budget": 2048,
+    "development_run": "artifacts/runs/20261123T130436Z-load-B0-122a9a56"
+  },
+  "S1": {
+    "max_num_batched_tokens": [
+      2048,
+      8192
+    ],
+    "dependent_scheduled_tokens": [
+      2048,
+      8192
+    ],
+    "native_encoder_buffer_and_input_token_limits_follow_budget": true,
+    "development_run": "artifacts/runs/20261123T130832Z-scheduler-S1-b872a106"
+  },
+  "Q1": {
+    "checkpoint_revision": [
+      "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "9cdc6310a8cb770ce18efaf4e9935334512aee45"
+    ],
+    "resolved_quantization": [
+      null,
+      "fp8"
+    ],
+    "development_run": "artifacts/runs/20261123T130941Z-variant-Q1-f9ea8410"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "source": {
+    "name": "DocVQA_VAL",
+    "split": "validation",
+    "registry_url": "https://opencompass.openxlab.space/utils/VLMEval/DocVQA_VAL.tsv",
+    "download_url": "https://opencompass.oss-cn-shanghai.aliyuncs.com/utils/VLMEval/DocVQA_VAL.tsv",
+    "size": 631032770,
+    "md5": "d5ee77e1926ff10690d469c56b73eabf",
+    "sha256": "05fea8a88593b192cd23415797771c94603832377d3b4b2dec4f0a6fb87a4d25"
+  },
+  "package_rows": 5349,
+  "unique_image_hashes": 1285,
+  "alias_rows": 4063,
+  "columns": [
+    "question",
+    "question_types",
+    "image",
+    "docId",
+    "ucsf_document_id",
+    "ucsf_document_page_no",
+    "answer",
+    "split",
+    "image_path",
+    "index"
+  ],
+  "representations": {
+    "image/jpeg": 1285
+  },
+  "seed": "docvqa-20261123",
+  "split": "Project-defined subsets of validation; UCSF document-disjoint",
+  "source_question_id": "Unavailable as a separate column; packaged index retained verbatim",
+  "selection": "Minimum seeded SHA-256 per page, then round-robin by first question type in seeded image order. First 20 eligible pages from distinct documents form development.",
+  "near_duplicates": "Exclude selected-page 256-bit horizontal dHash distances <= 8",
+  "image_bytes": "Decoded packaged base64 without re-encoding. Original scan resolution unverified.",
+  "screen": "Tesseract eng PSM_AUTO on the entire packaged page. At least 20 words and mean confidence 72. Lingua all languages, low accuracy mode; require English for page, question and substantive lines/paragraphs. Ambiguous items excluded.",
+  "language_audit_sha256": "a312c90d24ec2def87c7cd555ca4973213079ba601dbce065c48012ea25b216a",
+  "screen_exclusions": {},
+  "dev_n": 20,
+  "eval_n": 200,
+  "screen_counts": {
+    "development document": 43,
+    "ambiguous or non-English passage": 685,
+    "ambiguous text coverage": 242,
+    "English": 200,
+    "page language ambiguous or non-English": 17,
+    "question language ambiguous or non-English": 67,
+    "near-duplicate page": 1
+  },
+  "manual_language_sha256": "17a26b75092833d4e2730598508a5ee1b41b3909610fae0e210d3b2aafb91bde",
+  "evaluation_screen": "For initially uncertain pages, run the full Lingua models with minimum relative distance 0.10 on the same page, question and every substantive span. Use the initial strict 20-page development set."
+}

@@ -1,0 +1,41 @@
+{
+  "groups": 171,
+  "unique_pages": 200,
+  "bootstrap_draws": 2000,
+  "mean_delta_anls": -0.0025828763663585095,
+  "mean_delta_em": -0.008333333333333333,
+  "anls_ci95": [
+    -0.007244911371445442,
+    0.0009800778326458984
+  ],
+  "em_ci95": [
+    -0.01919973362726187,
+    0.0
+  ],
+  "pooled": {
+    "K0": {
+      "outcome_anls": 0.9624925957434665,
+      "outcome_em": 0.8916666666666667,
+      "text_anls": 0.9624925957434665,
+      "text_em": 0.8916666666666667,
+      "failures": 0,
+      "truncations": 0
+    },
+    "K1": {
+      "outcome_anls": 0.959909719377108,
+      "outcome_em": 0.8833333333333333,
+      "text_anls": 0.959909719377108,
+      "text_em": 0.8833333333333333,
+      "failures": 0,
+      "truncations": 0
+    }
+  },
+  "passed": true,
+  "guardrail": {
+    "max_anls_loss": 0.01,
+    "max_em_loss": 0.01,
+    "additional_failures": 0,
+    "additional_truncations": 0
+  },
+  "observations_per_page_per_arm": 3
+}

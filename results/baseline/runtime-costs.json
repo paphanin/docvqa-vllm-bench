@@ -1,0 +1,454 @@
+{
+  "scope": "The startup interval contains engine initialization and graph capture. Each warm-up pass has four requests. Log scans can detect only messages emitted inside the saved window. CUDA allocator peaks are process lifetime counters. Device memory includes desktop graphics. Evaluator durations time offline re-scoring of saved responses.",
+  "analysis_script_sha256": "a93b65370993f0105125fec14d6667d66128b3bac4ef18c988c51571d10e2418",
+  "matrix_sha256": "19336e8b7549a8fac34cea9fc6ab699d7c4bab7340bf3b667aafce3742501dff",
+  "checked_controls": {
+    "verified_run_controls": 9,
+    "identical_input_metadata_pairs": 220,
+    "minimum_selected_image_dhash_distance_bits": 26,
+    "measurement_code_sha256": "b57749951fd661c1da4830204da616f8df66285c0726fb4a7fbdaeaf508d754c"
+  },
+  "runs": [
+    {
+      "run": "artifacts/runs/20261123T131231Z-confirm-B0-a1d48219",
+      "condition": "B0",
+      "repetition": 1,
+      "startup_to_verified_endpoint_s": 35.140419991,
+      "startup_engine_init_s": 6.63,
+      "startup_engine_compilation_s": 0.26,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.05,
+      "startup_cubin_reload_warning_count": 0,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.824935112,
+        "2": 0.560961908,
+        "4": 0.500236072
+      },
+      "measured_serving_makespan_s": 26.450954376,
+      "measured_log_window": {
+        "start_byte": 29870,
+        "end_byte": 44902,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "496, [Not Found], [N/A]",
+      "compute_before_shutdown": "496, [Not Found], [N/A]",
+      "weight_load_bytes": 17705761792,
+      "cuda_parameter_bytes": {
+        "cuda:0": 17534247392
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 18664369664,
+        "observed_grids": [],
+        "peak_allocated_bytes": 18777816064,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 18981322752
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 18663484928,
+        "observed_grids": [],
+        "peak_allocated_bytes": 18885604864,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 19398656000
+      },
+      "device_sampled_peak_mib": 21317.0,
+      "offline_rescore_s": 0.018507624,
+      "mean_file_read_verify_ms_per_page": 3.74197509,
+      "mean_body_build_ms_per_page": 2.51656147
+    },
+    {
+      "run": "artifacts/runs/20261123T131407Z-confirm-S1-fcf31ce8",
+      "condition": "S1",
+      "repetition": 1,
+      "startup_to_verified_endpoint_s": 26.100374433,
+      "startup_engine_init_s": 5.47,
+      "startup_engine_compilation_s": 0.24,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.05,
+      "startup_cubin_reload_warning_count": 0,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.756624544,
+        "2": 0.559776403,
+        "4": 0.479622003
+      },
+      "measured_serving_makespan_s": 26.611871741,
+      "measured_log_window": {
+        "start_byte": 30169,
+        "end_byte": 45201,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "694, [Not Found], [N/A]",
+      "compute_before_shutdown": "694, [Not Found], [N/A]",
+      "weight_load_bytes": 17856756736,
+      "cuda_parameter_bytes": {
+        "cuda:0": 17534247392
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 19048228352,
+        "observed_grids": [],
+        "peak_allocated_bytes": 19270258176,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 19511902208
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 19062121984,
+        "observed_grids": [],
+        "peak_allocated_bytes": 19389166080,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 20044578816
+      },
+      "device_sampled_peak_mib": 21921.0,
+      "offline_rescore_s": 0.017980463,
+      "mean_file_read_verify_ms_per_page": 3.405788555,
+      "mean_body_build_ms_per_page": 2.35166678
+    },
+    {
+      "run": "artifacts/runs/20261123T131515Z-confirm-Q1-dbb5d9a9",
+      "condition": "Q1",
+      "repetition": 1,
+      "startup_to_verified_endpoint_s": 45.770739111,
+      "startup_engine_init_s": 11.25,
+      "startup_engine_compilation_s": 0.24,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.03,
+      "startup_cubin_reload_warning_count": 9,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.599794831,
+        "2": 0.365192022,
+        "4": 0.316554998
+      },
+      "measured_serving_makespan_s": 17.137929314,
+      "measured_log_window": {
+        "start_byte": 43828,
+        "end_byte": 58650,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "892, [Not Found], [N/A]",
+      "compute_before_shutdown": "892, [Not Found], [N/A]",
+      "weight_load_bytes": 10814368768,
+      "cuda_parameter_bytes": {
+        "cuda:0": 10642744064
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 11739127296,
+        "observed_grids": [],
+        "peak_allocated_bytes": 11857391104,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 12004098048
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 11738537472,
+        "observed_grids": [],
+        "peak_allocated_bytes": 11966966784,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 12475957248
+      },
+      "device_sampled_peak_mib": 14713.0,
+      "offline_rescore_s": 0.017880786,
+      "mean_file_read_verify_ms_per_page": 3.389485105,
+      "mean_body_build_ms_per_page": 2.41676067
+    },
+    {
+      "run": "artifacts/runs/20261123T131637Z-confirm-Q1-d4957b96",
+      "condition": "Q1",
+      "repetition": 2,
+      "startup_to_verified_endpoint_s": 33.598100349,
+      "startup_engine_init_s": 10.83,
+      "startup_engine_compilation_s": 0.21,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.03,
+      "startup_cubin_reload_warning_count": 9,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.595089589,
+        "2": 0.367931811,
+        "4": 0.30839377
+      },
+      "measured_serving_makespan_s": 17.263864637,
+      "measured_log_window": {
+        "start_byte": 46384,
+        "end_byte": 61208,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "",
+      "compute_before_shutdown": "",
+      "weight_load_bytes": 10814368768,
+      "cuda_parameter_bytes": {
+        "cuda:0": 10642744064
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 11739422208,
+        "observed_grids": [],
+        "peak_allocated_bytes": 11857266176,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 12004098048
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 11736866304,
+        "observed_grids": [],
+        "peak_allocated_bytes": 11965918208,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 12413042688
+      },
+      "device_sampled_peak_mib": 14656.0,
+      "offline_rescore_s": 0.017329734,
+      "mean_file_read_verify_ms_per_page": 3.43659904,
+      "mean_body_build_ms_per_page": 2.3640193199999997
+    },
+    {
+      "run": "artifacts/runs/20261123T131741Z-confirm-B0-60ccca67",
+      "condition": "B0",
+      "repetition": 2,
+      "startup_to_verified_endpoint_s": 29.114609733,
+      "startup_engine_init_s": 6.39,
+      "startup_engine_compilation_s": 0.24,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.05,
+      "startup_cubin_reload_warning_count": 0,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.791876158,
+        "2": 0.555538333,
+        "4": 0.492759164
+      },
+      "measured_serving_makespan_s": 27.321071886,
+      "measured_log_window": {
+        "start_byte": 30013,
+        "end_byte": 45048,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "1420, [Not Found], [N/A]",
+      "compute_before_shutdown": "1420, [Not Found], [N/A]",
+      "weight_load_bytes": 17705761792,
+      "cuda_parameter_bytes": {
+        "cuda:0": 17534247392
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 18663878144,
+        "observed_grids": [],
+        "peak_allocated_bytes": 18777816064,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 18926796800
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 18662993408,
+        "observed_grids": [],
+        "peak_allocated_bytes": 18886767104,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 19335741440
+      },
+      "device_sampled_peak_mib": 21322.0,
+      "offline_rescore_s": 0.017881243,
+      "mean_file_read_verify_ms_per_page": 3.39806667,
+      "mean_body_build_ms_per_page": 2.3528234500000003
+    },
+    {
+      "run": "artifacts/runs/20261123T131924Z-confirm-S1-0b81fd3e",
+      "condition": "S1",
+      "repetition": 2,
+      "startup_to_verified_endpoint_s": 26.589415878,
+      "startup_engine_init_s": 5.84,
+      "startup_engine_compilation_s": 0.22,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.05,
+      "startup_cubin_reload_warning_count": 0,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.82183543,
+        "2": 0.618322359,
+        "4": 0.502408158
+      },
+      "measured_serving_makespan_s": 27.298560582,
+      "measured_log_window": {
+        "start_byte": 30306,
+        "end_byte": 45342,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "",
+      "compute_before_shutdown": "",
+      "weight_load_bytes": 17856756736,
+      "cuda_parameter_bytes": {
+        "cuda:0": 17534247392
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 19048228352,
+        "observed_grids": [],
+        "peak_allocated_bytes": 19168114176,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 19279118336
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 19059402240,
+        "observed_grids": [],
+        "peak_allocated_bytes": 19386126848,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 20057161728
+      },
+      "device_sampled_peak_mib": 22002.0,
+      "offline_rescore_s": 0.017979079,
+      "mean_file_read_verify_ms_per_page": 3.671482075,
+      "mean_body_build_ms_per_page": 2.41979286
+    },
+    {
+      "run": "artifacts/runs/20261123T132035Z-confirm-S1-80e78b2a",
+      "condition": "S1",
+      "repetition": 3,
+      "startup_to_verified_endpoint_s": 26.593916046,
+      "startup_engine_init_s": 5.48,
+      "startup_engine_compilation_s": 0.19,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.05,
+      "startup_cubin_reload_warning_count": 0,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.793009451,
+        "2": 0.587640036,
+        "4": 0.516257186
+      },
+      "measured_serving_makespan_s": 27.443840831,
+      "measured_log_window": {
+        "start_byte": 30306,
+        "end_byte": 45341,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "1817, [Not Found], [N/A]",
+      "compute_before_shutdown": "1817, [Not Found], [N/A]",
+      "weight_load_bytes": 17856756736,
+      "cuda_parameter_bytes": {
+        "cuda:0": 17534247392
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 19048228352,
+        "observed_grids": [],
+        "peak_allocated_bytes": 19167888896,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 19264438272
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 19060418048,
+        "observed_grids": [],
+        "peak_allocated_bytes": 19390286336,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 19929235456
+      },
+      "device_sampled_peak_mib": 21885.0,
+      "offline_rescore_s": 0.017761688,
+      "mean_file_read_verify_ms_per_page": 3.58069954,
+      "mean_body_build_ms_per_page": 5.228286565
+    },
+    {
+      "run": "artifacts/runs/20261123T132147Z-confirm-Q1-4db51c30",
+      "condition": "Q1",
+      "repetition": 3,
+      "startup_to_verified_endpoint_s": 27.267991786,
+      "startup_engine_init_s": 4.83,
+      "startup_engine_compilation_s": 0.24,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.03,
+      "startup_cubin_reload_warning_count": 9,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.653637273,
+        "2": 0.380775313,
+        "4": 0.345198649
+      },
+      "measured_serving_makespan_s": 17.65537886,
+      "measured_log_window": {
+        "start_byte": 42993,
+        "end_byte": 57816,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "",
+      "compute_before_shutdown": "",
+      "weight_load_bytes": 10814368768,
+      "cuda_parameter_bytes": {
+        "cuda:0": 10642744064
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 11739127296,
+        "observed_grids": [],
+        "peak_allocated_bytes": 11857751552,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 12058624000
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 11739225600,
+        "observed_grids": [],
+        "peak_allocated_bytes": 11964738560,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 12356419584
+      },
+      "device_sampled_peak_mib": 14664.0,
+      "offline_rescore_s": 0.01779341,
+      "mean_file_read_verify_ms_per_page": 3.46902009,
+      "mean_body_build_ms_per_page": 2.4332121150000003
+    },
+    {
+      "run": "artifacts/runs/20261123T132251Z-confirm-B0-eac6b284",
+      "condition": "B0",
+      "repetition": 3,
+      "startup_to_verified_endpoint_s": 32.119254643,
+      "startup_engine_init_s": 6.83,
+      "startup_engine_compilation_s": 0.25,
+      "startup_graph_capture_log_s": 1.0,
+      "startup_graph_capture_log_gib": 0.05,
+      "startup_cubin_reload_warning_count": 0,
+      "warmup_serving_makespan_s_by_concurrency": {
+        "1": 0.809233942,
+        "2": 0.564372473,
+        "4": 0.50722268
+      },
+      "measured_serving_makespan_s": 27.741041887,
+      "measured_log_window": {
+        "start_byte": 30013,
+        "end_byte": 45048,
+        "scope": "Encloses client workload and buffered persistence. Inspect for engine JIT or recompilation events."
+      },
+      "measured_log_compile_or_capture_notices": [],
+      "compute_before_start": "",
+      "compute_at_ready": "2223, [Not Found], [N/A]",
+      "compute_before_shutdown": "2223, [Not Found], [N/A]",
+      "weight_load_bytes": 17705761792,
+      "cuda_parameter_bytes": {
+        "cuda:0": 17534247392
+      },
+      "kv_pool_bytes": 805306368,
+      "cuda_allocator_before": {
+        "allocated_bytes": 18664369664,
+        "observed_grids": [],
+        "peak_allocated_bytes": 18777817600,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 18981322752
+      },
+      "cuda_allocator_after": {
+        "allocated_bytes": 18664173056,
+        "observed_grids": [],
+        "peak_allocated_bytes": 18886426112,
+        "profile_encoder_including_transfers_ms": [],
+        "reserved_bytes": 19352518656
+      },
+      "device_sampled_peak_mib": 21333.0,
+      "offline_rescore_s": 0.017678855,
+      "mean_file_read_verify_ms_per_page": 3.6241926749999998,
+      "mean_body_build_ms_per_page": 4.828043705
+    }
+  ]
+}

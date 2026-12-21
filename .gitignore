@@ -1,0 +1,25 @@
+.venv/
+.cache/
+.work/
+__pycache__/
+*.py[cod]
+data/raw/
+data/images/
+artifacts/
+.env
+.env.*
+CODEX_HANDOFF*.md
+TALK_NOTES.md
+
+# Reports and diagnostic plans generated from a local archive
+/BENCHMARK_REPORT.md
+/SMOKE_REPORT.md
+/PROFILE.md
+/EXPERIMENT_PLAN.md
+/SCORING.md
+/matched_profile/plan.json
+/matched_profile/plan.sha256
+
+# Recreate question and answer text from the verified validation TSV
+/data/*_manifest.jsonl
+/data/visual_audit.md

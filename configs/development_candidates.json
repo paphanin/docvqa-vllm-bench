@@ -1,0 +1,87 @@
+{
+  "baseline": 2048,
+  "alternatives": [
+    4096,
+    8192
+  ],
+  "C": 4,
+  "default_resolution": "artifacts/runs/20261123T130436Z-load-B0-122a9a56/worker.json",
+  "common_controls": {
+    "attention": [
+      "vllm.v1.attention.backends.flash_attn.FlashAttentionBackend"
+    ],
+    "runner": "vllm.v1.worker.gpu.model_runner.GPUModelRunner",
+    "dtype": "torch.bfloat16",
+    "cache": {
+      "kv_cache_memory_bytes": 805306368,
+      "cache_dtype": "bfloat16",
+      "block_size": 64,
+      "enable_extensible_kv_cache": false,
+      "enable_prefix_caching": false,
+      "num_gpu_blocks": 85,
+      "kv_cache_layout": "LBNHC"
+    },
+    "mm": {
+      "mm_processor_cache_gb": 0.0,
+      "mm_processor_kwargs": {
+        "size": {
+          "longest_edge": 1048576,
+          "shortest_edge": 65536
+        },
+        "device": "cpu"
+      }
+    },
+    "offload": "OffloadConfig(offload_backend='auto', uva=UVAOffloadConfig(cpu_offload_gb=0.0, cpu_offload_params=set()), prefetch=PrefetchOffloadConfig(offload_group_size=0, offload_num_in_group=1, offload_prefetch_step=1, offload_params=set()))",
+    "compile": {
+      "prefill_cudagraph_capture_token_sizes": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "decode_cudagraph_capture_request_sizes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "compile_sizes": [],
+      "compile_ranges_endpoints": [
+        8192
+      ],
+      "cudagraph_mode": "FULL_AND_PIECEWISE",
+      "mode": "3",
+      "captured_token_counts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "capture_descriptors": {
+        "FULL": [
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=2, num_reqs=2, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=3, num_reqs=3, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=4, num_reqs=4, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)"
+        ],
+        "PIECEWISE": [
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.PIECEWISE: 1>, num_tokens=1, num_reqs=None, uniform_token_count=None, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.PIECEWISE: 1>, num_tokens=2, num_reqs=None, uniform_token_count=None, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.PIECEWISE: 1>, num_tokens=4, num_reqs=None, uniform_token_count=None, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.PIECEWISE: 1>, num_tokens=8, num_reqs=None, uniform_token_count=None, max_query_len=None, num_active_loras=0, num_ubatches=1)"
+        ]
+      }
+    },
+    "scheduler": {
+      "max_num_seqs": 4,
+      "max_num_active_seqs": null,
+      "enable_chunked_prefill": true,
+      "async_scheduling": true,
+      "stream_interval": 1
+    }
+  },
+  "variant_order": [
+    "official Q1, baseline scheduler",
+    "G1 if Q1 cannot run comparably"
+  ]
+}

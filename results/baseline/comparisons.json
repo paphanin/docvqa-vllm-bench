@@ -1,0 +1,60 @@
+[
+  {
+    "campaign": "48e12effa48d494d8b7abb7565f75258",
+    "candidate": "S1",
+    "guardrail_pass": true,
+    "paired_file": "results/baseline/S1-paired.jsonl",
+    "groups": 171,
+    "unique_pages": 200,
+    "bootstrap_draws": 2000,
+    "mean_delta_anls": -0.00037037037037037035,
+    "mean_delta_em": -0.003333333333333333,
+    "anls_ci95": [
+      -0.0011454753722794958,
+      0.0
+    ],
+    "em_ci95": [
+      -0.010309278350515464,
+      0.0
+    ],
+    "throughput_ratio_by_rep": [
+      0.9939531737351611,
+      1.0008246333696744,
+      1.0108294264578408
+    ],
+    "p95_difference_s_by_rep": [
+      0.001358927200000637,
+      -0.05610336735000021,
+      -0.04518714980000027
+    ]
+  },
+  {
+    "campaign": "48e12effa48d494d8b7abb7565f75258",
+    "candidate": "Q1",
+    "guardrail_pass": true,
+    "paired_file": "results/baseline/Q1-paired.jsonl",
+    "groups": 171,
+    "unique_pages": 200,
+    "bootstrap_draws": 2000,
+    "mean_delta_anls": 0.004421296296296296,
+    "mean_delta_em": 0.015,
+    "anls_ci95": [
+      -0.00413547150976509,
+      0.016468229500649457
+    ],
+    "em_ci95": [
+      0.0,
+      0.03500883838383834
+    ],
+    "throughput_ratio_by_rep": [
+      1.5434160038454687,
+      1.5825582776781821,
+      1.5712515776056248
+    ],
+    "p95_difference_s_by_rep": [
+      -0.2607046474999991,
+      -0.37757940320000005,
+      -0.3337089390000004
+    ]
+  }
+]
